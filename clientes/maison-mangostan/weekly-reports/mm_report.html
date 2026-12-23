@@ -1676,6 +1676,108 @@ const WEEKS = {
       woman: null
     }
   },
+  cw20: {
+    label: '7–13 dic', month: 'dic', range: '7–13 dic 2026',
+    destacado: 'Semana post-BF: ventas online <strong>5.554 €</strong> (-64% vs la de BF, el <strong>outlet se mantiene en el 55%</strong>). <strong>37 pedidos</strong> · AOV 147 €. Meta: <strong>22 compras</strong> con ROAS 2,88x y <strong>CPA 64 €</strong> (semana sin promoción fuerte).',
+    puntos: [
+      { cat: 'Meta Ads', texto: '22 compras sobre 1.410€ · CPA 64,07€ · ROAS Meta 2,88x. FW26-KIDS: 7 compras · ROAS 3,08x (ahora con menos retorno). [TESTEO]_[JAP-EEUU 2026] se come 409€ sin convertir bien (6 compras · ROAS 2,91x). Retargeting CAT: 3 compras · ROAS 16,74x (la más rentable en pequeño). Flash Navidad testeando (108€ · 1 compra). ROAS Negocio 3,94x · ROAS Neto 3,44x.' },
+      { cat: 'Shopify', texto: 'Ventas online (Online Store): 5.554€ brutas · 4.855€ netas · 37 pedidos. Outlet 3.055€ (55% del valor, 24 pedidos) · FW26/otros 2.499€ (45%, 13 pedidos). AOV 147,30€. Sesiones 7.847 y conversión 0,45%. Clientes nuevos 65%. Top: Litchy Pink Boot 488€ · Early Bird Boot 386€ · Cow Fur Jacket Beige 316€ · Bandana Padded Parka 295€.' }
+    ],
+    meta: {
+      inv: 1409.61, compras: 22, valConv: 4063.20, cpa: 64.07,
+      roasMeta: 2.88, roasNeg: 3.94, roasNeto: 3.44,
+      campanas: [
+        { nombre: 'FW26 - KIDS - VENTAS',                tipo: 'main',      cat: 'venta',     inv: 425.16, compras: 7, val: 1308.97, roas: 3.08, ctr: 4.00, cpm: 22.91 },
+        { nombre: '[TESTEO]_[JAP - EEUU 2026]',           tipo: 'main',      cat: 'venta',     inv: 409.30, compras: 6, val: 1192.91, roas: 2.91, ctr: 4.49, cpm: 33.81 },
+        { nombre: '[OUTLET]_2026_ADV+',                  tipo: 'main',      cat: 'venta',     inv: 144.07, compras: 4, val:  304.78, roas: 2.12, ctr: 4.61, cpm: 10.85 },
+        { nombre: 'FLASH - FW26 - KIDS - NAVIDAD',       tipo: 'main',      cat: 'venta',     inv: 108.49, compras: 1, val:  165.00, roas: 1.52, ctr: 4.75, cpm: 22.41 },
+        { nombre: '[TESTING ADS]_[ABO]_[VENTAS]_[OPEN]', tipo: 'main',      cat: 'venta',     inv:  96.36, compras: 0, val:    0.00, roas: 0.00, ctr: 4.76, cpm: 20.59 },
+        { nombre: '[TESTING]_[ABO]_[VENTAS]_[SA]',       tipo: 'main',      cat: 'venta',     inv:  85.59, compras: 1, val:  302.90, roas: 3.54, ctr: 6.54, cpm: 50.41 },
+        { nombre: '[VENTS]_[ABO]_[RETARGETTING]_[CAT]',  tipo: 'main',      cat: 'venta',     inv:  47.10, compras: 3, val:  788.64, roas: 16.74, ctr: 1.79, cpm: 0.19 },
+        { nombre: '[TESTING]_[ABO]_[ATC]_[EEUU]',        tipo: 'main',      cat: 'venta',     inv:  40.18, compras: 0, val:    0.00, roas: 0.00, ctr: 8.50, cpm: 18.16 },
+        { nombre: 'RETARGETTIN_OUTLET_2026',             tipo: 'main',      cat: 'venta',     inv:  28.20, compras: 0, val:    0.00, roas: 0.00, ctr: 9.47, cpm: 11.17 },
+        { nombre: '[VENTS]_[ABO]_[PROSPECTING]_[CAT]',   tipo: 'main',      cat: 'venta',     inv:  25.16, compras: 0, val:    0.00, roas: 0.00, ctr: 6.95, cpm: 23.00 }
+      ]
+    },
+    creatividades: [],
+    mail: {
+      envios: [],
+      flujos: [],
+      soloResumen: true,
+      nota: 'Pendiente de datos Klaviyo de la semana.'
+    },
+    ecomm: {
+      // Shopify, canal Online Store. Outlet = etiqueta OUTLET2025. Split outlet/FW26 vía GraphQL sobre line items.
+      brutas: 5553.79, descuentos: 103.68, devoluciones: 594.89, netas: 4855.22,
+      envio: 515.68, devCargos: 0, impuestos: 789.63, totales: 5553.79,
+      pedidos: 37, aov: 147.30,
+      sesiones: 7847, conv: 0.45, carrito: null, pago: null, compra: 0.45,
+      habituales: 35.14, cartSes: null, pagoSes: null, compraSes: 35,
+      seg: { label: 'Outlet', brutas: 3054.58, netas: null, netasEst: false, pedidos: 24, aov: null, otro: { label: 'FW26 / otros', brutas: 2499.21 } },
+      nota: 'Outlet = productos con etiqueta OUTLET2025 · pedidos outlet = pedidos con algún producto outlet. Sesiones y conversión: total de la tienda.',
+      topVentas: [
+        { nombre: 'LITCHY PINK BOOT',       val: 488.05 },
+        { nombre: 'EARLY BIRD BOOT',        val: 385.51 },
+        { nombre: 'COW FUR JACKET BEIGE',   val: 315.92 },
+        { nombre: 'BANDANA PADDED PARKA',   val: 294.87 },
+        { nombre: 'CORDUROY TROUSERS BEIGE', val: 215.07 }
+      ],
+      topPaginas: [], topProductos: [],
+      topPaises: [],
+      kids:  null,
+      woman: null
+    }
+  },
+  cw21: {
+    label: '14–20 dic', month: 'dic', range: '14–20 dic 2026',
+    destacado: 'Ventas online <strong>6.755 €</strong> (+22% vs la anterior). <strong>38 pedidos</strong> · AOV sube a <strong>175 €</strong>. El <strong>FW26 vuelve a dominar (63% del valor)</strong>: Navidad empuja gifting de kids. Meta: <strong>24 compras</strong>, ROAS 3,50x y <strong>CPA 70 €</strong>. Devoluciones altas: <strong>1.431 €</strong> (21% sobre venta).',
+    puntos: [
+      { cat: 'Meta Ads', texto: '24 compras sobre 1.689€ · CPA 70,38€ · ROAS Meta 3,50x. Outlet ADV+ se reactiva: 7 compras · 1.416€ · ROAS 3,69x. [TESTEO]_[JAP-EEUU 2026] es la joya: 6 compras · 1.637€ · ROAS 5,11x. FW26-KIDS pierde eficiencia: 490€ invertidos, solo 4 compras · ROAS 2,15x. Flash Navidad 196€ con 1 compra (ROAS 0,84x). Retargeting CAT: 2 compras ROAS 13,87x. ROAS Negocio 4,00x · ROAS Neto 3,10x.' },
+      { cat: 'Shopify', texto: 'Ventas online (Online Store): 6.755€ brutas · 5.229€ netas · 38 pedidos. Outlet 2.500€ (37%, 21 pedidos) · FW26/otros 4.256€ (63%, 17 pedidos). AOV sube a 175,25€. Sesiones 7.020 y conversión 0,46%. Clientes nuevos 71%. Devoluciones 1.431€ (21% sobre brutas, concentradas en 1 refund de ~187€ reatribuido). Top: Ruffles Nylon Jacket Black 722€ · Fringes Boot Blue 531€ · Litchy Pink Boot 418€ · Nylon Quilted Dress 208€.' }
+    ],
+    meta: {
+      inv: 1689.20, compras: 24, valConv: 5915.73, cpa: 70.38,
+      roasMeta: 3.50, roasNeg: 4.00, roasNeto: 3.10,
+      campanas: [
+        { nombre: 'FW26 - KIDS - VENTAS',                tipo: 'main',      cat: 'venta',     inv: 490.24, compras: 4, val: 1053.41, roas: 2.15, ctr: 4.94, cpm: 13.82 },
+        { nombre: '[OUTLET]_2026_ADV+',                  tipo: 'main',      cat: 'venta',     inv: 384.05, compras: 7, val: 1416.25, roas: 3.69, ctr: 3.62, cpm: 16.98 },
+        { nombre: '[TESTEO]_[JAP - EEUU 2026]',           tipo: 'main',      cat: 'venta',     inv: 320.37, compras: 6, val: 1637.53, roas: 5.11, ctr: 6.33, cpm: 35.16 },
+        { nombre: 'FLASH - FW26 - KIDS - NAVIDAD',       tipo: 'main',      cat: 'venta',     inv: 195.82, compras: 1, val:  163.68, roas: 0.84, ctr: 4.02, cpm: 28.40 },
+        { nombre: '[TESTING ADS]_[ABO]_[VENTAS]_[OPEN]', tipo: 'main',      cat: 'venta',     inv: 168.68, compras: 4, val:  948.84, roas: 5.63, ctr: 7.61, cpm: 16.19 },
+        { nombre: '[VENTS]_[ABO]_[PROSPECTING]_[CAT]',   tipo: 'main',      cat: 'venta',     inv:  52.04, compras: 0, val:    0.00, roas: 0.00, ctr: 6.67, cpm: 20.05 },
+        { nombre: '[VENTS]_[ABO]_[RETARGETTING]_[CAT]',  tipo: 'main',      cat: 'venta',     inv:  50.17, compras: 2, val:  696.01, roas: 13.87, ctr: 1.71, cpm: 0.34 },
+        { nombre: 'RETARGETTIN_OUTLET_2026',             tipo: 'main',      cat: 'venta',     inv:  27.83, compras: 0, val:    0.00, roas: 0.00, ctr: 9.26, cpm: 10.60 }
+      ]
+    },
+    creatividades: [],
+    mail: {
+      envios: [],
+      flujos: [],
+      soloResumen: true,
+      nota: 'Pendiente de datos Klaviyo de la semana.'
+    },
+    ecomm: {
+      // Shopify, canal Online Store. Outlet = etiqueta OUTLET2025. Split outlet/FW26 vía GraphQL sobre line items.
+      brutas: 6755.21, descuentos: 95.68, devoluciones: 1430.69, netas: 5228.84,
+      envio: 483.04, devCargos: 0, impuestos: 748.64, totales: 6755.21,
+      pedidos: 38, aov: 175.25,
+      sesiones: 7020, conv: 0.46, carrito: null, pago: null, compra: 0.46,
+      habituales: 28.95, cartSes: null, pagoSes: null, compraSes: 32,
+      seg: { label: 'FW26 / otros', brutas: 4255.78, netas: null, netasEst: false, pedidos: 17, aov: null, otro: { label: 'Outlet', brutas: 2499.43 } },
+      nota: 'Outlet = productos con etiqueta OUTLET2025 · pedidos outlet = pedidos con algún producto outlet. Sesiones y conversión: total de la tienda.',
+      topVentas: [
+        { nombre: 'RUFFLES NYLON JACKET BLACK', val: 722.41 },
+        { nombre: 'FRINGES BOOT BLUE',          val: 531.12 },
+        { nombre: 'LITCHY PINK BOOT',           val: 418.18 },
+        { nombre: 'NYLON QUILTED DRESS BLACK',  val: 208.46 },
+        { nombre: 'PETAL BOOT',                 val: 160.09 }
+      ],
+      topPaginas: [], topProductos: [],
+      topPaises: [],
+      kids:  null,
+      woman: null
+    }
+  },
   acumulado: {
     label: 'Acumulado', month: 'acumulado', range: '29 jun–31 oct 2026',
     puntos: [
@@ -2174,7 +2276,7 @@ let currentWeek=weekKeys[weekKeys.length-1];
 currentMonth=WEEKS[currentWeek].month;
 
 function buildMonthSelector(){
-  const labels={jul:'Jul',ago:'Ago',sep:'Sep',oct:'Oct',nov:'Nov',acumulado:'Acumulado'};
+  const labels={jul:'Jul',ago:'Ago',sep:'Sep',oct:'Oct',nov:'Nov',dic:'Dic',acumulado:'Acumulado'};
   document.getElementById('month-selector').innerHTML=months.map(m=>`<button class="month-btn ${m===currentMonth?'active':''}" onclick="selectMonth('${m}')">${labels[m]||m}</button>`).join('');
 }
 function buildWeekSelector(){
