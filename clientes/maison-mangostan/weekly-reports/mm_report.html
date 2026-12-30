@@ -1778,6 +1778,125 @@ const WEEKS = {
       woman: null
     }
   },
+  cw22: {
+    label: '25–30 dic', month: 'dic', range: '25–30 dic 2026',
+    destacado: 'Semana navideña corta (6 días): ventas online <strong>3.454 €</strong> brutas · <strong>3.346 €</strong> netas · <strong>20 pedidos</strong> · AOV sube a <strong>171,66 €</strong>. Meta: <strong>12 compras</strong> con <strong>ROAS 2,36x</strong> y <strong>CPA 100,89 €</strong>. La nueva <strong>[WINTER SALE]_[ABO]_EUROPA</strong> arranca llevándose el <strong>50 % del gasto</strong> (600 €) todavía en aprendizaje (ROAS 1,19x).',
+    puntos: [
+      { cat: 'Meta Ads', texto: '12 compras sobre 1.211€ · CPA 100,89€ · ROAS Meta 2,36x. Nueva campaña [WINTER SALE]_[ABO]_EUROPA arranca con el 50% del gasto (600€, 3 compras, ROAS 1,19x). FW26-KIDS: 2 compras · ROAS 1,91x. [TESTEO]_[JAP - EEUU 2026] baja a 2 compras · ROAS 1,48x. [OUTLET]_2026_ADV+: 1 compra · ROAS 2,90x. Retargeting CAT, siempre rentable en pequeño: 4 compras sobre 39€ · ROAS 29,05x. ROAS Negocio 2,85x · ROAS Neto 2,76x.' },
+      { cat: 'Shopify', texto: 'Ventas online (Online Store): 3.454€ brutas · 3.346€ netas · 20 pedidos. AOV sube a 171,66€ (+16% vs la semana anterior). Sesiones 4.239 y conversión 0,40%. Clientes nuevos 70% (14/20). Top ventas: Tricolor Fur Jacket 275€ · Citron Metallic Green 217€ · Fringes Boot Blue 188€ · Early Bird Boot 188€. Por países: EEUU lidera con 4 pedidos (588€), Francia 2 pedidos (375€), Reino Unido 2 pedidos (337€), Países Bajos 2 (469€) y Japón 2 (282€). Devoluciones 87,56€ (2,5% sobre venta bruta).' }
+    ],
+    meta: {
+      inv: 1210.71, compras: 12, valConv: 2860.24, cpa: 100.89,
+      roasMeta: 2.36, roasNeg: 2.85, roasNeto: 2.76,
+      campanas: [
+        { nombre: '[WINTER SALE]_[ABO]_EUROPA',              tipo: 'main',      cat: 'venta',     inv: 600.24, compras: 3, val:  715.58, roas: 1.19, ctr: 2.65, cpm: 17.53 },
+        { nombre: 'FW26 - KIDS - VENTAS',                    tipo: 'main',      cat: 'venta',     inv: 218.87, compras: 2, val:  418.44, roas: 1.91, ctr: 3.43, cpm:  9.81 },
+        { nombre: '[TESTEO]_[JAP - EEUU 2026]',              tipo: 'main',      cat: 'venta',     inv: 204.69, compras: 2, val:  303.81, roas: 1.48, ctr: 3.58, cpm: 30.63 },
+        { nombre: '[OUTLET]_2026_ADV+',                      tipo: 'main',      cat: 'venta',     inv: 103.50, compras: 1, val:  299.77, roas: 2.90, ctr: 3.53, cpm: 16.11 },
+        { nombre: '[VENTS]_[ABO]_[RETARGETTING]_[CAT]',      tipo: 'main',      cat: 'venta',     inv:  38.64, compras: 4, val: 1122.64, roas: 29.05, ctr: 2.16, cpm:  0.48 },
+        { nombre: '[VENTS]_[ABO]_[PROSPECTING]_[CAT]',       tipo: 'main',      cat: 'venta',     inv:  32.35, compras: 0, val:    0.00, roas:  0.00, ctr: 6.55, cpm: 15.94 },
+        { nombre: '[VENTS]_[SALE]_[RETARGETTING]_[CAT]',     tipo: 'main',      cat: 'venta',     inv:  12.42, compras: 0, val:    0.00, roas:  0.00, ctr: 2.23, cpm:  0.82 }
+      ]
+    },
+    creatividades: [],
+    mail: {
+      envios: [],
+      flujos: [],
+      soloResumen: true,
+      nota: 'Pendiente de datos Klaviyo de la semana.'
+    },
+    ecomm: {
+      // Shopify, canal Online Store, 25-30 dic 2026 (6 días). Excluye Marketplacer, Shop, REVER, Facebook & Instagram y Draft Orders.
+      brutas: 3453.74, descuentos: 20.57, devoluciones: 87.56, netas: 3345.61,
+      envio: 289.35, devCargos: 0, impuestos: 363.80, totales: 4156.52,
+      pedidos: 20, aov: 171.66,
+      sesiones: 4239, conv: 0.40, carrito: null, pago: null, compra: 0.40,
+      habituales: 30.00, cartSes: null, pagoSes: null, compraSes: 20,
+      nota: 'Semana parcial (6 días). Sesiones y conversión: total de la tienda. Sin split outlet/FW26 este tramo.',
+      topVentas: [
+        { nombre: 'TRICOLOR FUR JACKET MULTICOLOR', val: 275.30 },
+        { nombre: 'CITRON METALLIC GREEN',          val: 217.38 },
+        { nombre: 'FRINGES BOOT BLUE',              val: 188.00 },
+        { nombre: 'EARLY BIRD BOOT',                val: 188.00 },
+        { nombre: 'POSTCARD VELVET SKIRT BLUE',     val: 158.40 }
+      ],
+      topPaginas: [], topProductos: [],
+      topPaises: [],
+      kids:  null,
+      woman: null
+    }
+  },
+  acum_dic: {
+    label: 'Acumulado dic', month: 'dic', range: '1–30 dic 2026',
+    devolucionesInfo: {
+      kpis: [
+        { label: 'Devoluciones (tienda)', value: '3.598 €',  sub: '+28% vs nov (2.817 €)' },
+        { label: 'Devoluciones online',   value: '2.726 €',  sub: '+4% vs nov (2.629 €)' },
+        { label: '% sobre venta bruta',   value: '8,7%',     sub: 'vs 9,5% en nov' },
+        { label: 'Botas',                 value: '1.560 €',  sub: 'Litchy Pink + Early Bird + E.B. Pink + Carrot' }
+      ],
+      top: [
+        { nombre: 'LITCHY PINK BOOT',         val:  592.00, tasa: null },
+        { nombre: 'EARLY BIRD BOOT',          val:  347.84, tasa: null },
+        { nombre: 'EARLY BIRD BOOT PINK',     val:  312.04, tasa: null },
+        { nombre: 'CARROT BOOT',              val:  308.20, tasa: null },
+        { nombre: 'RUFFLES NYLON JACKET BLACK', val: 177.27, tasa: null }
+      ]
+    },
+    destacado: 'Diciembre cierra con <strong>31.197 €</strong> en ventas online brutas (<strong>+13 % vs nov</strong>) y <strong>189 pedidos</strong> (+36%). AOV estable en 160 €. Meta sube un 71% la inversión (<strong>6.417 €</strong>) y pasa de 74 a <strong>110 compras</strong> (ROAS Meta 3,60x · ROAS Negocio <strong>4,86x</strong>). Las novedades: <strong>[TESTEO]_[JAP-EEUU 2026]</strong> escala a 1.415 € · ROAS 5,27x y <strong>[OUTLET]_2026_ADV+</strong> a 1.386 € · ROAS 3,25x; Retargeting CAT en 214 € sostiene <strong>ROAS 15,51x</strong>.',
+    puntos: [
+      { cat: 'Meta Ads', texto: '110 compras sobre 6.417€ · CPA 58,34€ · ROAS Meta 3,60x. Top por volumen: FW26-KIDS 1.647€ (22 compras · ROAS 2,66x), [TESTEO]_[JAP-EEUU 2026] 1.415€ (26 compras · ROAS 5,27x) y [OUTLET]_2026_ADV+ 1.386€ (33 compras · ROAS 3,25x). [WINTER SALE]_[ABO]_EUROPA arranca con 600€ · ROAS 1,19x. Retargeting CAT 214€ · 12 compras · ROAS 15,51x es la más rentable. RETARGETTIN_OUTLET_2026 106€ · 5 compras · ROAS 8,72x. FLASH-FW26-KIDS-NAVIDAD no funcionó (315€ · 2 compras · ROAS 1,04x). ROAS Negocio 4,86x · ROAS Neto 4,30x.' },
+      { cat: 'Shopify', texto: 'Ventas online (Online Store): 31.197€ brutas · 27.607€ netas · 189 pedidos. AOV 160,49€. Clientes nuevos 67% (127/189). Top: Litchy Pink Boot 1.849€ brutas / 1.226€ netas (-33% por 592€ devueltos) · Fringes Boot Blue 1.261€ · Early Bird Boot 1.336€/988€ · Bandana Padded Parka Green 996€ · Ruffles Nylon Jacket Black 871€ · Early Bird Boot Pink 1.164€/828€. Por país: EEUU 36 pedidos / 7.284€ netas · Francia 24 / 3.121€ · España 31 / 2.799€ · Bélgica 28 / 2.719€ · Japón 15 / 2.556€ (Japón crece empujado por [TESTEO] JAP-EEUU).' }
+    ],
+    meta: {
+      inv: 6416.87, compras: 110, valConv: 23120.00, cpa: 58.34,
+      roasMeta: 3.60, roasNeg: 4.86, roasNeto: 4.30,
+      campanas: [
+        { nombre: 'FW26 - KIDS - VENTAS',                    tipo: 'main',      cat: 'venta',     inv: 1647.23, compras: 22, val:  4377.53, roas:  2.66, ctr: 4.19, cpm: 15.17 },
+        { nombre: '[TESTEO]_[JAP - EEUU 2026]',              tipo: 'main',      cat: 'venta',     inv: 1414.85, compras: 26, val:  7452.26, roas:  5.27, ctr: 4.85, cpm: 28.83 },
+        { nombre: '[OUTLET]_2026_ADV+',                      tipo: 'main',      cat: 'venta',     inv: 1385.95, compras: 33, val:  4497.95, roas:  3.25, ctr: 3.84, cpm: 15.20 },
+        { nombre: '[WINTER SALE]_[ABO]_EUROPA',              tipo: 'main',      cat: 'venta',     inv:  600.24, compras:  3, val:   715.58, roas:  1.19, ctr: 2.65, cpm: 17.53 },
+        { nombre: '[TESTING ADS]_[ABO]_[VENTAS]_[OPEN]',     tipo: 'main',      cat: 'venta',     inv:  358.02, compras:  5, val:  1027.52, roas:  2.87, ctr: 6.68, cpm: 16.80 },
+        { nombre: 'FLASH - FW26 - KIDS - NAVIDAD',           tipo: 'main',      cat: 'venta',     inv:  315.30, compras:  2, val:   328.68, roas:  1.04, ctr: 4.32, cpm: 26.02 },
+        { nombre: '[VENTS]_[ABO]_[RETARGETTING]_[CAT]',      tipo: 'main',      cat: 'venta',     inv:  214.37, compras: 12, val:  3324.29, roas: 15.51, ctr: 2.30, cpm:  0.28 },
+        { nombre: '[TESTING]_[ABO]_[VENTAS]_[SA]',           tipo: 'main',      cat: 'venta',     inv:  152.33, compras:  2, val:   468.98, roas:  3.08, ctr: 5.21, cpm: 42.41 },
+        { nombre: '[VENTS]_[ABO]_[PROSPECTING]_[CAT]',       tipo: 'main',      cat: 'venta',     inv:  141.46, compras:  0, val:     0.00, roas:  0.00, ctr: 6.31, cpm: 18.79 },
+        { nombre: 'RETARGETTIN_OUTLET_2026',                 tipo: 'main',      cat: 'venta',     inv:  106.39, compras:  5, val:   927.21, roas:  8.72, ctr: 8.27, cpm: 11.81 },
+        { nombre: '[TESTING]_[ABO]_[ATC]_[EEUU]',            tipo: 'main',      cat: 'venta',     inv:   68.31, compras:  0, val:     0.00, roas:  0.00, ctr: 8.73, cpm: 17.86 },
+        { nombre: '[VENTS]_[SALE]_[RETARGETTING]_[CAT]',     tipo: 'main',      cat: 'venta',     inv:   12.42, compras:  0, val:     0.00, roas:  0.00, ctr: 2.23, cpm:  0.82 }
+      ]
+    },
+    creatividades: [],
+    mail: {
+      envios: [],
+      flujos: [],
+      soloResumen: true,
+      nota: 'Pendiente de datos Klaviyo del mes.'
+    },
+    ecomm: {
+      // Shopify, canal Online Store, 1-30 dic 2026. Excluye Marketplacer, Shop, REVER, Facebook & Instagram y Draft Orders.
+      // vs noviembre (Online Store): brutas 27.644 → 31.197 (+13%) · netas 24.151 → 27.607 (+14%) · pedidos 139 → 189 (+36%).
+      brutas: 31196.66, descuentos: 863.71, devoluciones: 2725.51, netas: 27607.44,
+      envio: 2440.72, devCargos: 0, impuestos: 3914.56, totales: 35935.41,
+      pedidos: 189, aov: 160.49,
+      sesiones: 30031, conv: 0.54, carrito: null, pago: null, compra: 0.54,
+      habituales: 32.80, cartSes: null, pagoSes: null, compraSes: 162,
+      nota: 'Acumulado mensual. Sesiones y conversión: total de la tienda. Sin split outlet/FW26 este mes.',
+      topVentas: [
+        { nombre: 'LITCHY PINK BOOT',             val: 1849.42 },
+        { nombre: 'EARLY BIRD BOOT',              val: 1335.74 },
+        { nombre: 'FRINGES BOOT BLUE',            val: 1260.81 },
+        { nombre: 'EARLY BIRD BOOT PINK',         val: 1163.80 },
+        { nombre: 'BANDANA PADDED PARKA GREEN',   val:  996.33 },
+        { nombre: 'RUFFLES NYLON JACKET BLACK',   val:  871.11 },
+        { nombre: 'NYLON QUILTED DRESS BLACK WOMAN', val: 573.61 }
+      ],
+      topPaginas: [], topProductos: [],
+      topPaises: [],
+      kids:  null,
+      woman: null
+    }
+  },
   acumulado: {
     label: 'Acumulado', month: 'acumulado', range: '29 jun–31 oct 2026',
     puntos: [
