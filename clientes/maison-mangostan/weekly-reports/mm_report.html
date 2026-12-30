@@ -1783,6 +1783,7 @@ const WEEKS = {
     destacado: '<strong>Inicio de rebajas</strong>: ventas online <strong>3.454 €</strong> brutas · <strong>3.346 €</strong> netas · <strong>20 pedidos</strong> · AOV sube a <strong>171,66 €</strong>. Meta: <strong>12 compras</strong> con <strong>ROAS 2,36x</strong> y <strong>CPA 100,89 €</strong>. La nueva <strong>[WINTER SALE]_[ABO]_EUROPA</strong> arranca llevándose el <strong>50 % del gasto</strong> (600 €) todavía en aprendizaje (ROAS 1,19x).',
     puntos: [
       { cat: 'Meta Ads', texto: '12 compras sobre 1.211€ · CPA 100,89€ · ROAS Meta 2,36x. Nueva campaña [WINTER SALE]_[ABO]_EUROPA arranca con el 50% del gasto (600€, 3 compras, ROAS 1,19x). FW26-KIDS: 2 compras · ROAS 1,91x. [TESTEO]_[JAP - EEUU 2026] baja a 2 compras · ROAS 1,48x. [OUTLET]_2026_ADV+: 1 compra · ROAS 2,90x. Retargeting CAT, siempre rentable en pequeño: 4 compras sobre 39€ · ROAS 29,05x. ROAS Negocio 2,85x · ROAS Neto 2,76x.' },
+      { cat: 'Email', texto: '3 envíos de rebajas inicial · 5.088 destinatarios · apertura media 43,58% (NO ESPAÑA 50,81%, España 47,41%, Sale push 40,86%). Clics 2,14% medio. 0€ atribuidos todavía (ventana de atribución aún corta, muchos envíos en los últimos 2 días). Flujos: 258,50€ (CHECK OUT STARTED, 2 conversiones). Total email semana: 258,50€.' },
       { cat: 'Shopify', texto: 'Ventas online (Online Store): 3.454€ brutas · 3.346€ netas · 20 pedidos. AOV sube a 171,66€ (+16% vs la semana anterior). Sesiones 4.239 y conversión 0,40%. Clientes nuevos 70% (14/20). Top ventas: Tricolor Fur Jacket 275€ · Citron Metallic Green 217€ · Fringes Boot Blue 188€ · Early Bird Boot 188€. Por países: EEUU lidera con 4 pedidos (588€), Francia 2 pedidos (375€), Reino Unido 2 pedidos (337€), Países Bajos 2 (469€) y Japón 2 (282€). Devoluciones 87,56€ (2,5% sobre venta bruta).' }
     ],
     meta: {
@@ -1800,10 +1801,19 @@ const WEEKS = {
     },
     creatividades: [],
     mail: {
-      envios: [],
-      flujos: [],
-      soloResumen: true,
-      nota: 'Pendiente de datos Klaviyo de la semana.'
+      envios: [
+        { subject: 'EXTRA 10 - NOBUY 180D - ESPAÑA',    fecha: '25 dic · 19:00', dest:  137, apertura: 47.41, clics: 1.48, pedidos: 0, ingresos:   0.00 },
+        { subject: 'EXTRA 10 - NOBUY 180D - NO ESPAÑA', fecha: '25 dic · 20:00', dest:  996, apertura: 50.81, clics: 4.36, pedidos: 0, ingresos:   0.00 },
+        { subject: 'MM ENG 90D - Sale push',            fecha: '29 dic · 20:30', dest: 3955, apertura: 40.86, clics: 1.62, pedidos: 0, ingresos:   0.00 }
+      ],
+      flujos: [
+        { nombre: 'CHECK OUT STARTED',       estado: 'Activo', ingresos: 258.50 },
+        { nombre: 'Viewed Product',          estado: 'Activo', ingresos:   0.00 },
+        { nombre: 'Postcompra',              estado: 'Activo', ingresos:   0.00 },
+        { nombre: 'Flow Bienvenida Kids',    estado: 'Activo', ingresos:   0.00 },
+        { nombre: 'Flow Bienvenida Ambos',   estado: 'Activo', ingresos:   0.00 },
+        { nombre: 'Flow Bienvenida Mujer',   estado: 'Activo', ingresos:   0.00 }
+      ]
     },
     ecomm: {
       // Shopify, canal Online Store, 25-30 dic 2026 (6 días). Excluye Marketplacer, Shop, REVER, Facebook & Instagram y Draft Orders.
@@ -1846,6 +1856,7 @@ const WEEKS = {
     destacado: 'Diciembre cierra con <strong>31.197 €</strong> en ventas online brutas (<strong>+13 % vs nov</strong>) y <strong>189 pedidos</strong> (+36%). AOV estable en 160 €. Meta sube un 71% la inversión (<strong>6.417 €</strong>) y pasa de 74 a <strong>110 compras</strong> (ROAS Meta 3,60x · ROAS Negocio <strong>4,86x</strong>). Las novedades: <strong>[TESTEO]_[JAP-EEUU 2026]</strong> escala a 1.415 € · ROAS 5,27x y <strong>[OUTLET]_2026_ADV+</strong> a 1.386 € · ROAS 3,25x; Retargeting CAT en 214 € sostiene <strong>ROAS 15,51x</strong>.',
     puntos: [
       { cat: 'Meta Ads', texto: '110 compras sobre 6.417€ · CPA 58,34€ · ROAS Meta 3,60x. Top por volumen: FW26-KIDS 1.647€ (22 compras · ROAS 2,66x), [TESTEO]_[JAP-EEUU 2026] 1.415€ (26 compras · ROAS 5,27x) y [OUTLET]_2026_ADV+ 1.386€ (33 compras · ROAS 3,25x). [WINTER SALE]_[ABO]_EUROPA arranca con 600€ · ROAS 1,19x. Retargeting CAT 214€ · 12 compras · ROAS 15,51x es la más rentable. RETARGETTIN_OUTLET_2026 106€ · 5 compras · ROAS 8,72x. FLASH-FW26-KIDS-NAVIDAD no funcionó (315€ · 2 compras · ROAS 1,04x). ROAS Negocio 4,86x · ROAS Neto 4,30x.' },
+      { cat: 'Email', texto: '19 envíos · 34.492 destinatarios · apertura media 42,06% · 25 pedidos · 4.647€. Top campañas: Gifting Guide 1.219€ (3 dic, 4 ped), Outlet Revival 803€ (1 dic, 6 ped), Rebajeras Fuera España 616€ (23 dic, 3 ped), Outfit inspiration 543€ (16 dic), Outlet Last hours 418€ (7 dic), NO Rebajeras Fuera España 351€ (23 dic), Rebajeras España 257€ (23 dic), Jacket UGC 228€ (12 dic), Acceso anticipado España 212€ (20 dic). Flujos: 6.078€ · 31 pedidos (CHECK OUT STARTED 1.893€, Bienvenida Ambos 1.894€, Bienvenida Kids 1.496€, Postcompra 368€, Viewed Product 243€, Bienvenida Mujer 184€). Total email: 10.725€.' },
       { cat: 'Shopify', texto: 'Ventas online (Online Store): 31.197€ brutas · 27.607€ netas · 189 pedidos. AOV 160,49€. Clientes nuevos 67% (127/189). Top: Litchy Pink Boot 1.849€ brutas / 1.226€ netas (-33% por 592€ devueltos) · Fringes Boot Blue 1.261€ · Early Bird Boot 1.336€/988€ · Bandana Padded Parka Green 996€ · Ruffles Nylon Jacket Black 871€ · Early Bird Boot Pink 1.164€/828€. Por país: EEUU 36 pedidos / 7.284€ netas · Francia 24 / 3.121€ · España 31 / 2.799€ · Bélgica 28 / 2.719€ · Japón 15 / 2.556€ (Japón crece empujado por [TESTEO] JAP-EEUU).' }
     ],
     meta: {
@@ -1868,10 +1879,34 @@ const WEEKS = {
     },
     creatividades: [],
     mail: {
-      envios: [],
-      flujos: [],
-      soloResumen: true,
-      nota: 'Pendiente de datos Klaviyo del mes.'
+      envios: [
+        { subject: 'Outlet Revival',                     fecha: ' 1 dic · 10:30', dest: 3240, apertura: 58.86, clics: 2.66, pedidos:  6, ingresos:  802.83 },
+        { subject: 'Gifting Guide',                      fecha: ' 3 dic · 10:30', dest: 3230, apertura: 59.08, clics: 1.61, pedidos:  4, ingresos: 1219.20 },
+        { subject: 'POPUP-ALICANTE',                     fecha: ' 6 dic · 18:00', dest:  428, apertura: 38.88, clics: 0.94, pedidos:  0, ingresos:    0.00 },
+        { subject: 'Outlet Last hours',                  fecha: ' 7 dic · 10:30', dest: 4651, apertura: 40.86, clics: 2.62, pedidos:  2, ingresos:  417.52 },
+        { subject: 'POPUP-ALICANTE recordatorio',        fecha: ' 9 dic · 18:00', dest:  439, apertura: 41.65, clics: 0.92, pedidos:  0, ingresos:    0.00 },
+        { subject: 'POPUP-ALICANTE último día',          fecha: '11 dic · 08:30', dest:  442, apertura: 40.32, clics: 0.68, pedidos:  0, ingresos:    0.00 },
+        { subject: 'Jacket UGC',                         fecha: '12 dic · 10:30', dest: 3297, apertura: 57.73, clics: 1.31, pedidos:  2, ingresos:  227.68 },
+        { subject: 'Outfit inspiration',                 fecha: '16 dic · 10:00', dest: 3301, apertura: 56.65, clics: 1.01, pedidos:  2, ingresos:  543.15 },
+        { subject: 'Early access (sin España)',          fecha: '20 dic · 10:30', dest: 4295, apertura: 41.02, clics: 1.99, pedidos:  0, ingresos:    0.00 },
+        { subject: 'Acceso anticipado (España)',         fecha: '20 dic · 09:30', dest:  448, apertura: 42.92, clics: 1.80, pedidos:  2, ingresos:  212.00 },
+        { subject: 'Early SIN REBAJERAS (sin España)',   fecha: '22 dic · 10:30', dest:   98, apertura: 46.39, clics: 4.12, pedidos:  0, ingresos:    0.00 },
+        { subject: 'WS26 Rebajeras España',              fecha: '23 dic · 12:08', dest:  174, apertura: 54.65, clics: 9.88, pedidos:  2, ingresos:  257.46 },
+        { subject: 'WS26 NO Rebajeras España',           fecha: '23 dic · 12:12', dest:  369, apertura: 36.24, clics: 1.91, pedidos:  0, ingresos:    0.00 },
+        { subject: 'WS26 NO Rebajeras Fuera España',     fecha: '23 dic · 12:19', dest: 3740, apertura: 37.83, clics: 1.51, pedidos:  2, ingresos:  351.36 },
+        { subject: 'WS26 Rebajeras Fuera España',        fecha: '23 dic · 12:28', dest: 1293, apertura: 53.08, clics: 6.55, pedidos:  3, ingresos:  615.86 },
+        { subject: 'EXTRA 10 - NOBUY 180D España',       fecha: '25 dic · 19:00', dest:  137, apertura: 47.41, clics: 1.48, pedidos:  0, ingresos:    0.00 },
+        { subject: 'EXTRA 10 - NOBUY 180D sin España',   fecha: '25 dic · 20:00', dest:  996, apertura: 50.81, clics: 4.36, pedidos:  0, ingresos:    0.00 },
+        { subject: 'MM ENG 90D - Sale push',             fecha: '29 dic · 20:30', dest: 3955, apertura: 40.86, clics: 1.62, pedidos:  0, ingresos:    0.00 }
+      ],
+      flujos: [
+        { nombre: 'CHECK OUT STARTED',       estado: 'Activo', ingresos: 1893.29 },
+        { nombre: 'Flow Bienvenida Ambos',   estado: 'Activo', ingresos: 1893.68 },
+        { nombre: 'Flow Bienvenida Kids',    estado: 'Activo', ingresos: 1495.74 },
+        { nombre: 'Postcompra',              estado: 'Activo', ingresos:  368.15 },
+        { nombre: 'Viewed Product',          estado: 'Activo', ingresos:  242.65 },
+        { nombre: 'Flow Bienvenida Mujer',   estado: 'Activo', ingresos:  183.99 }
+      ]
     },
     ecomm: {
       // Shopify, canal Online Store, 1-30 dic 2026. Excluye Marketplacer, Shop, REVER, Facebook & Instagram y Draft Orders.
